@@ -1,0 +1,6 @@
+project_id = "xpxtqrwukdcvyeefecyb"
+
+# Scheduled media cleanup is called by pg_cron with the secret key in the "apikey" header.
+# The function checks that key itself (auth: 'secret'), so the platform JWT check is off.
+[functions.cleanup-expired-media]
+verify_jwt = false
